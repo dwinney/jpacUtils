@@ -3,6 +3,7 @@
 Collection of common and otherwise useful methods for JPAC analyses. 
 
 These fall into a few categories:
+- [pdg](./jpacUtils/pdg.hpp) - Meson and baryon masses from the PDG. C++ does not have the luxury of nifty API's to grab the latest particle info (as far as I know).
 - [math](./jpacUtils/math.hpp) - Mathematical functions such as angular polynomials, complex numerical derivatives, and useful global constants.
 - [plotter](./jpacUtils/plotter.hpp) - Make plots easily within ROOT with JPAC colors and style.
 - [data](./jpacUtils/data.hpp) - Simple interface for working with data sets in plots and fitters. 
