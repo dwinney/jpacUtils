@@ -20,8 +20,20 @@ namespace jpacUtils
     enum class jpacColor: Int_t { Blue   = 2001, Red      = 2002, Green = 2003,
                                   Orange = 2004, Purple   = 2005, Brown = 2006, 
                                   Pink   = 2007, Gold     = 2008, Aqua  = 2009, 
-                                  Grey   = 2010, DarkGrey = 2011                };
+                                  LightGrey   = 2010, DarkGrey = 2011                };
 
+    using jpacColor::Blue;
+    using jpacColor::Red;
+    using jpacColor::Green;
+    using jpacColor::Orange;
+    using jpacColor::Purple;
+    using jpacColor::Brown;
+    using jpacColor::Pink;
+    using jpacColor::Gold;
+    using jpacColor::Aqua;
+    using jpacColor::LightGrey;
+    using jpacColor::DarkGrey;
+        
     // Convert from jpacColor to its underlying int
     inline constexpr Int_t operator+(jpacColor x)
     {
@@ -31,7 +43,7 @@ namespace jpacUtils
     constexpr std::array<jpacColor,11> JPACCOLORS = {jpacColor::Blue,   jpacColor::Red,    jpacColor::Green, 
                                                      jpacColor::Orange, jpacColor::Purple, jpacColor::Brown, 
                                                      jpacColor::Pink,   jpacColor::Gold,   jpacColor::Aqua, 
-                                                     jpacColor::Grey,   jpacColor::DarkGrey };
+                                                     jpacColor::LightGrey,   jpacColor::DarkGrey };
 
                                                      
     struct entry_style

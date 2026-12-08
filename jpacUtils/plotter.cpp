@@ -19,17 +19,17 @@ namespace jpacUtils
         if (gROOT->GetColor(+jpacColor::Blue) != nullptr) return;
 
         // make sure each color gets a free index
-        jpacBlue     = new TColor(+jpacColor::Blue,     0.12156862745098039, 0.4666666666666667,  0.7058823529411765);
-        jpacRed      = new TColor(+jpacColor::Red,      0.8392156862745098,  0.15294117647058825, 0.1568627450980392);
-        jpacGreen    = new TColor(+jpacColor::Green,    0.0,                 0.6196078431372549,  0.45098039215686275);
-        jpacOrange   = new TColor(+jpacColor::Orange,   0.8823529411764706,  0.4980392156862745,  0.054901960784313725);
-        jpacPurple   = new TColor(+jpacColor::Purple,   0.5803921568627451,  0.403921568627451,   0.7411764705882353);
-        jpacBrown    = new TColor(+jpacColor::Brown,    0.5490196078431373,  0.33725490196078434, 0.29411764705882354);
-        jpacPink     = new TColor(+jpacColor::Pink,     0.8901960784313725,  0.4666666666666667,  0.7607843137254902);
-        jpacGold     = new TColor(+jpacColor::Gold,     0.7372549019607844,  0.7411764705882353,  0.13333333333333333);
-        jpacAqua     = new TColor(+jpacColor::Aqua,     0.09019607843137255, 0.7450980392156863,  0.8117647058823529);
-        jpacGrey     = new TColor(+jpacColor::Grey,     0.4980392156862745,  0.4980392156862745,  0.4980392156862745);   
-        jpacDarkGrey = new TColor(+jpacColor::DarkGrey, 0.31372549019,       0.31372549019,       0.31372549019);
+        jpacBlue      = new TColor(+jpacColor::Blue,     0.12156862745098039, 0.4666666666666667,  0.7058823529411765);
+        jpacRed       = new TColor(+jpacColor::Red,      0.8392156862745098,  0.15294117647058825, 0.1568627450980392);
+        jpacGreen     = new TColor(+jpacColor::Green,    0.0,                 0.6196078431372549,  0.45098039215686275);
+        jpacOrange    = new TColor(+jpacColor::Orange,   0.8823529411764706,  0.4980392156862745,  0.054901960784313725);
+        jpacPurple    = new TColor(+jpacColor::Purple,   0.5803921568627451,  0.403921568627451,   0.7411764705882353);
+        jpacBrown     = new TColor(+jpacColor::Brown,    0.5490196078431373,  0.33725490196078434, 0.29411764705882354);
+        jpacPink      = new TColor(+jpacColor::Pink,     0.8901960784313725,  0.4666666666666667,  0.7607843137254902);
+        jpacGold      = new TColor(+jpacColor::Gold,     0.7372549019607844,  0.7411764705882353,  0.13333333333333333);
+        jpacAqua      = new TColor(+jpacColor::Aqua,     0.09019607843137255, 0.7450980392156863,  0.8117647058823529);
+        jpacLightGrey = new TColor(+jpacColor::LightGrey,0.4980392156862745,  0.4980392156862745,  0.4980392156862745);   
+        jpacDarkGrey  = new TColor(+jpacColor::DarkGrey, 0.31372549019,       0.31372549019,       0.31372549019);
     };
 
     // Set up all the default style options

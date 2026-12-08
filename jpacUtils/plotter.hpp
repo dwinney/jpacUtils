@@ -114,7 +114,7 @@ namespace jpacUtils
         TColor *jpacBlue,   *jpacRed,    *jpacGreen;
         TColor *jpacOrange, *jpacPurple, *jpacBrown;
         TColor *jpacPink,   *jpacGold,   *jpacAqua;
-        TColor *jpacGrey,   *jpacDarkGrey;
+        TColor *jpacLightGrey, *jpacDarkGrey;
 
         // Number of plots created
         int _Nplots = 0;

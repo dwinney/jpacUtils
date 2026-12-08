@@ -192,7 +192,7 @@ namespace jpacUtils
             _prelim = x;
         };
 
-        inline void shade_region(std::array<double,2> xs, std::array<int,2> style = {+jpacColor::Grey, 1001})
+        inline void shade_region(std::array<double,2> xs, std::array<int,2> style = {+jpacColor::LightGrey, 1001})
         {
             shaded new_shaded;
             new_shaded._xmin = xs[0];
