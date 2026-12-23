@@ -3,7 +3,7 @@ cmake_policy(VERSION 3.30)
 
 project (jpacUtils)
 
-set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_FLAGS "-fPIC -O3") 
 set(CMAKE_BUILD_TYPE "Release")
 
@@ -25,13 +25,13 @@ list(APPEND CMAKE_MODULE_PATH "${ROOT_PREFIX}/share/root/cmake")
 # Find ROOT
 find_package(ROOT REQUIRED COMPONENTS MathMore)
 if (ROOT_FOUND)
-    message("-- ROOT found! (${ROOT_USE_FILE})")
+    message("-- Found ROOT: (${ROOT_USE_FILE})")
     #---Define useful ROOT functions and macros (e.g. ROOT_GENERATE_DICTIONARY)
     include(${ROOT_USE_FILE})
     list(APPEND CMAKE_PREFIX_PATH $ENV{ROOTSYS}) 
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} ${ROOT_CXX_FLAGS}")
 else()
-    message(SEND_ERROR "-- Root not found")
+    message(SEND_ERROR "-- ROOT not found")
 endif()
 
 ##-----------------------------------------------------------------------

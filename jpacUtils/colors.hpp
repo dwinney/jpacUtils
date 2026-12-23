@@ -22,18 +22,6 @@ namespace jpacUtils
                                   Pink   = 2007, Gold     = 2008, Aqua  = 2009, 
                                   LightGrey   = 2010, DarkGrey = 2011                };
 
-    using jpacColor::Blue;
-    using jpacColor::Red;
-    using jpacColor::Green;
-    using jpacColor::Orange;
-    using jpacColor::Purple;
-    using jpacColor::Brown;
-    using jpacColor::Pink;
-    using jpacColor::Gold;
-    using jpacColor::Aqua;
-    using jpacColor::LightGrey;
-    using jpacColor::DarkGrey;
-        
     // Convert from jpacColor to its underlying int
     inline constexpr Int_t operator+(jpacColor x)
     {
